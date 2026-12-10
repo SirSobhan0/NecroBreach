@@ -1,0 +1,441 @@
+:root {
+  --bg-void: #070608;
+  --bg-iron: #121013;
+  --bg-basalt: #1a1519;
+  --bg-parchment: #221a16;
+  --bg-parchment-light: #2d221b;
+  --bg-glass: rgba(12, 10, 12, 0.9);
+
+  --ink-ivory: #e6decb;
+  --ink-parchment: #d8c6a8;
+  --ink-muted: #9e8f7d;
+  --ink-dim: #6e6155;
+
+  --gold: #c89b4b;
+  --gold-bright: #e5be73;
+  --gold-dark: #7c5c27;
+  --gold-dim: rgba(200, 155, 75, 0.16);
+
+  --crimson: #b91c1c;
+  --crimson-bright: #ef4444;
+  --crimson-deep: #450a0a;
+  --crimson-dim: rgba(185, 28, 28, 0.22);
+
+  /* Ghostly Moonlit-Blue Spectral Souls */
+  --soul: #7dd3fc;
+  --soul-mid: #38bdf8;
+  --soul-deep: #172a45;
+  --soul-pale: #e0f2fe;
+  --soul-glow: rgba(125, 211, 252, 0.35);
+
+  /* Sovereign Amethyst Mana */
+  --mana: #c084fc;
+  --mana-deep: #2e1065;
+  --mana-glow: rgba(192, 132, 252, 0.38);
+
+  --occult: #581c3a;
+  --occult-bright: #9f4b68;
+  --occult-dim: rgba(88, 28, 58, 0.28);
+
+  --bone: #cfc5b0;
+  --iron-border: rgba(200, 155, 75, 0.16);
+  --hairline: rgba(200, 155, 75, 0.12);
+
+  --border-subtle: rgba(200, 155, 75, 0.14);
+  --border-strong: rgba(200, 155, 75, 0.38);
+  --border-crimson: rgba(239, 68, 68, 0.48);
+
+  --radius-sm: 4px;
+  --radius-md: 7px;
+  --radius-lg: 10px;
+
+  --shadow-iron: 0 10px 28px rgba(0, 0, 0, 0.78);
+  --shadow-gold: 0 0 18px rgba(200, 155, 75, 0.25);
+  --shadow-crimson: 0 0 22px rgba(185, 28, 28, 0.38);
+}
+
+/* Custom Grimdark Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(124, 92, 39, 0.5);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--gold);
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: 0.05em;
+  margin: 0;
+  color: var(--ink-ivory);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+.text-gold {
+  color: var(--gold-bright);
+}
+
+.text-crimson {
+  color: var(--crimson-bright);
+}
+
+.text-soul {
+  color: var(--soul);
+}
+
+.text-mana {
+  color: var(--mana);
+}
+
+.text-occult {
+  color: #f3d2de;
+}
+
+.text-ivory {
+  color: var(--ink-ivory);
+}
+
+.text-muted {
+  color: var(--ink-muted);
+}
+
+/* Atmospheric Wrought-Iron Panel (softer hairline framing) */
+.iron-panel {
+  position: relative;
+  background: linear-gradient(180deg, rgba(24, 19, 22, 0.92) 0%, rgba(12, 10, 13, 0.95) 100%);
+  border: 1px solid rgba(200, 155, 75, 0.22);
+  box-shadow: var(--shadow-iron);
+  border-radius: var(--radius-md);
+}
+
+/* Forged Gothic Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.42rem 0.85rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(200, 155, 75, 0.32);
+  background: linear-gradient(180deg, rgba(38, 30, 34, 0.92) 0%, rgba(19, 15, 18, 0.96) 100%);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.55);
+  color: var(--ink-ivory);
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+  transition: transform 0.12s ease, border-color 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+  user-select: none;
+  white-space: nowrap;
+}
+
+.btn:hover:not(:disabled) {
+  border-color: var(--gold-bright);
+  box-shadow: var(--shadow-gold);
+  transform: translateY(-1px);
+}
+
+.btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.btn:disabled {
+  opacity: 0.38;
+  cursor: not-allowed;
+}
+
+.btn-sm {
+  padding: 0.28rem 0.58rem;
+  font-size: 0.73rem;
+}
+
+.btn-lg {
+  padding: 0.75rem 1.55rem;
+  font-size: 0.95rem;
+  font-family: var(--font-display);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.btn-primary,
+.btn-gold {
+  background: linear-gradient(180deg, #6e4e1e 0%, #3a270d 100%);
+  border-color: var(--gold);
+  color: #fff3da;
+}
+
+.btn-primary:hover:not(:disabled),
+.btn-gold:hover:not(:disabled) {
+  background: linear-gradient(180deg, #876026 0%, #4b3211 100%);
+  border-color: var(--gold-bright);
+  box-shadow: 0 0 18px rgba(200, 155, 75, 0.35);
+}
+
+.btn-crimson {
+  background: linear-gradient(180deg, #7f1d1d 0%, #3f0909 100%);
+  border-color: #dc2626;
+  color: #fde8e8;
+}
+
+.btn-crimson:hover:not(:disabled) {
+  background: linear-gradient(180deg, #991b1b 0%, #520c0c 100%);
+  border-color: #f87171;
+  box-shadow: var(--shadow-crimson);
+}
+
+.btn-occult {
+  background: linear-gradient(180deg, #581c3a 0%, #3b1224 100%);
+  border-color: #9f4b68;
+  color: #f5e1e8;
+}
+
+.btn-occult:hover:not(:disabled) {
+  background: linear-gradient(180deg, #702349 0%, #4b172f 100%);
+  border-color: var(--gold-bright);
+  box-shadow: 0 0 14px rgba(159, 75, 104, 0.35);
+}
+
+.btn-ghost {
+  background: transparent;
+  border-color: transparent;
+  box-shadow: none;
+  color: var(--ink-parchment);
+}
+
+.btn-ghost:hover:not(:disabled) {
+  background: rgba(200, 155, 75, 0.08);
+  border-color: rgba(200, 155, 75, 0.25);
+  color: var(--ink-ivory);
+  box-shadow: none;
+}
+
+.btn.is-active {
+  border-color: var(--gold-bright);
+  background: linear-gradient(180deg, #573d19 0%, #2b1d0b 100%);
+  color: var(--gold-bright);
+}
+
+/* Lightweight Tags & Gems (minimal borders) */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.24rem;
+  padding: 0.1rem 0.42rem;
+  border-radius: 3px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  background: rgba(20, 16, 18, 0.72);
+  color: var(--ink-parchment);
+}
+
+.badge-gold {
+  background: rgba(124, 92, 39, 0.28);
+  color: var(--gold-bright);
+}
+
+.badge-crimson {
+  background: rgba(127, 29, 29, 0.38);
+  color: #fca5a5;
+}
+
+.badge-soul {
+  background: rgba(23, 42, 69, 0.72);
+  color: var(--soul-pale);
+  box-shadow: inset 0 0 0 1px rgba(125, 211, 252, 0.28);
+}
+
+.badge-mana {
+  background: rgba(46, 16, 101, 0.72);
+  color: #f3e8ff;
+  box-shadow: inset 0 0 0 1px rgba(192, 132, 252, 0.34);
+}
+
+.badge-occult {
+  background: rgba(59, 18, 36, 0.72);
+  color: #f3d2de;
+}
+
+.badge-ivory {
+  background: rgba(230, 222, 203, 0.1);
+  color: var(--ink-ivory);
+}
+
+.kbd {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.15rem;
+  height: 1.15rem;
+  padding: 0 0.24rem;
+  border-radius: 3px;
+  background: rgba(7, 6, 8, 0.78);
+  border: 1px solid rgba(200, 155, 75, 0.3);
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  color: var(--gold-bright);
+}
+
+/* Phylactery Blood-Chalice Pips */
+.pip-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.22rem;
+}
+
+.pip {
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  transform: rotate(45deg);
+  border: 1px solid rgba(200, 155, 75, 0.28);
+  background: rgba(18, 16, 19, 0.85);
+}
+
+.pip.is-filled-blood {
+  background: radial-gradient(circle at 35% 35%, #ef4444, #7f1d1d);
+  border-color: #fca5a5;
+  box-shadow: 0 0 6px rgba(220, 38, 38, 0.55);
+}
+
+/* Native <dialog> Modals — Carved Basilica Framing */
+dialog.nb-dialog {
+  width: min(920px, calc(100vw - 2rem));
+  max-height: calc(100dvh - 2rem);
+  padding: 0;
+  border: 1px solid rgba(200, 155, 75, 0.38);
+  border-radius: var(--radius-lg);
+  background: linear-gradient(180deg, #191416 0%, #0c0a0c 100%);
+  color: var(--ink-ivory);
+  box-shadow: 0 28px 72px rgba(0, 0, 0, 0.94);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+dialog.nb-dialog:not([open]) {
+  display: none;
+}
+
+dialog.nb-dialog::backdrop {
+  background: rgba(4, 3, 5, 0.84);
+  backdrop-filter: blur(7px);
+}
+
+.nb-dialog-scene-banner {
+  position: relative;
+  height: 152px;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  border-bottom: 1px solid var(--hairline);
+  flex-shrink: 0;
+}
+
+.nb-dialog-scene-banner::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(7, 6, 8, 0.18) 0%, rgba(12, 10, 12, 0.95) 100%);
+}
+
+.nb-dialog-scene-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding: 0.9rem 1.35rem;
+  gap: 1rem;
+}
+
+.nb-dialog-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.95rem 1.35rem;
+  border-bottom: 1px solid var(--hairline);
+  background: rgba(14, 11, 13, 0.9);
+}
+
+.nb-dialog-title-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.16rem;
+}
+
+.nb-dialog-kicker {
+  font-size: 0.69rem;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.nb-dialog-body {
+  padding: 1.2rem 1.35rem;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.nb-dialog-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.85rem 1.35rem;
+  border-top: 1px solid var(--hairline);
+  background: rgba(8, 7, 9, 0.88);
+}
+
+.modal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
+  gap: 0.85rem;
+}
+
+.modal-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 0.92rem;
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(200, 155, 75, 0.15);
+  background: rgba(24, 19, 17, 0.76);
+  transition: border-color 0.15s ease, transform 0.12s ease, box-shadow 0.15s ease;
+}
+
+.modal-card.is-clickable {
+  cursor: pointer;
+}
+
+.modal-card.is-clickable:hover:not(.is-disabled) {
+  border-color: var(--gold-bright);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-gold);
+}
+
+.modal-card.is-disabled {
+  opacity: 0.44;
+  cursor: not-allowed;
+}
