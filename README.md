@@ -106,3 +106,11 @@ necrobreach/
     ├── combat.test.ts    # 9x9 combat, Air/Ground, 3-AP, Sovereign & physics tests
     └── run.test.ts       # 11-floor DAG map, Skill Trees, Consumables & storage tests
 ```
+
+---
+
+## Contributors
+
+- **Sobhan** — Game Design, Direction & Playtesting
+- **Antigravity** (Google DeepMind) — AI Development Partner
+
